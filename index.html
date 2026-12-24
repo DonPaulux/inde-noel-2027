@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'Inde en famille 2027</title>
+<meta name="claude:search" content="Carnet de voyage qui compare huit itinéraires de deux semaines en Inde pour les fêtes de fin d'année, tous avec le Taj Mahal à Agra et Jaipur. On y trouve un conseil, un comparatif en barres, le programme jour par jour de chaque option, des idées d'hôtels et des conseils pratiques. Page illustrée en safran et bordeaux, avec un Taj Mahal au lever du soleil. Aussi appelé road book, plan de vacances ou itinéraire de voyage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;600&family=Rozha+One&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#1a120c);--ink:light-dark(#2a1206,#f8ede3);--mute:light-dark(#74543f,#c9b2a0);
+--pink:light-dark(#8c1c3a,#ffb36b);--hero:light-dark(#f28c28,#5a2408);--heroInk:light-dark(#2a1206,#fff3e6);
+--btn:light-dark(#8c1c3a,#ffb36b);--btnInk:light-dark(#ffffff,#2a1206);--mari:#ffb22e;--pea:light-dark(#0f6b78,#5ccfd6);
+--soft:light-dark(#fff3e6,#24150c);--line:light-dark(#f4d9bf,#3d2a1c);--fest:light-dark(#ffe6bd,#3a2a12);
+--sky1:light-dark(#ffc27a,#1a1030);--sky2:light-dark(#fff0c4,#6e3a1c);--sun:light-dark(#fffaf0,#f3e4c6);--far:light-dark(#f2a660,#3b2418);
+--m1:light-dark(#fffbf6,#efe4da);--m2:light-dark(#f2dcc8,#b9a593);--arch:light-dark(#e6c3a6,#6a4a3a);--shade:light-dark(rgba(160,80,30,.16),rgba(30,12,4,.32));
+--gold:#c98a12;--lawn:light-dark(#6c9b57,#213a29);--tree:light-dark(#2d5b38,#13251a);--pool:light-dark(#9fd3dc,#2b4a66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Hind,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.05;margin:0 0 .35em}
+h1{font-size:clamp(36px,5.2vw,52px)}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:19px;font-weight:600;margin:1.2em 0 .3em}
+p{margin:0 0 .8em;max-width:68ch}
+a{color:var(--pea)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mari);outline-offset:2px}
+ul{margin:0 0 .8em;padding-left:1.2em}li{margin:.2em 0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--soft)}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+
+/* Hero */
+.hero{background:var(--hero);color:var(--heroInk)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .meta{font-size:18px;opacity:.92;margin-bottom:1.2em}
+.hero svg{width:100%;height:auto;display:block;border-radius:18px}
+.reco{background:light-dark(rgba(255,255,255,.4),rgba(255,255,255,.1));border-radius:16px;padding:18px 20px;margin-bottom:18px}
+.reco b{font-size:20px;display:block;margin-bottom:4px}
+.reco p{margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--btn);color:var(--btnInk);font-weight:600;text-decoration:none}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* Nav */
+nav.scroll{display:flex;gap:4px;overflow-x:auto;white-space:nowrap;background:var(--bg);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px);z-index:5}
+nav.scroll a{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:0 12px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;border-radius:8px}
+nav.scroll a:hover{background:var(--soft)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0}}
+
+/* Profile */
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:2px 28px;margin-top:16px}
+.facts div{padding:12px 0;border-top:1px solid var(--line)}
+.facts dt{font-size:14px;color:var(--mute)}
+.facts dd{margin:0;font-weight:600}
+
+/* Comparison cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin-top:20px}
+.card{background:var(--bg);border-radius:16px;padding:18px 18px 14px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;box-shadow:0 0 0 1px var(--line)}
+.card:hover{box-shadow:0 0 0 2px var(--pink)}
+.card.top{box-shadow:0 0 0 3px var(--pink)}
+.card .lab{align-self:flex-start;background:var(--btn);color:var(--btnInk);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.card h3{margin:0;font-size:21px}
+.card .rt{font-size:14px;color:var(--mute);margin:0}
+.m{display:grid;grid-template-columns:6.2em minmax(0,1fr);align-items:center;gap:10px;font-size:14px}
+.bar{height:9px;background:var(--line);border-radius:5px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--pea);border-radius:5px}
+.m.fit .bar i{background:var(--pink)}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;font-size:14px;margin-top:6px;padding-top:8px;border-top:1px solid var(--line)}
+.kv span:nth-child(odd){color:var(--mute)}
+
+/* Itinerary */
+.it .head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:end;margin-bottom:12px}
+.it .tag{font-size:19px;max-width:60ch}
+.pill{display:inline-block;background:var(--btn);color:var(--btnInk);border-radius:999px;padding:3px 14px;font-size:14px;font-weight:600;margin-bottom:10px}
+.steps{list-style:none;padding:0;margin:8px 0 24px;display:flex;flex-wrap:wrap;gap:8px}
+.steps li{margin:0;display:flex;flex-direction:column;background:var(--bg);border-radius:12px;padding:8px 14px;box-shadow:0 0 0 1px var(--line);min-width:96px}
+.alt .steps li{background:var(--bg)}
+.steps b{font-size:16px}
+.steps span{font-size:14px;color:var(--mute)}
+.steps li.fly{background:transparent;box-shadow:none;justify-content:center;color:var(--mute);padding-inline:2px;min-width:0}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,3.5vw,48px)}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+.side h3:first-child{margin-top:0}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{text-align:left;font-size:14px;color:var(--mute);font-weight:600;padding:6px 8px}
+td{padding:10px 8px;border-top:1px solid var(--line);vertical-align:top}
+td.d{white-space:nowrap;font-weight:600;color:var(--pea)}
+td.n{font-weight:600;white-space:nowrap}
+tr.f td{background:var(--fest)}
+.nye{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:12px 0 28px}
+.nye div{background:var(--bg);border-radius:14px;padding:14px 16px;box-shadow:0 0 0 1px var(--line)}
+.nye div.pick{box-shadow:0 0 0 3px var(--pea)}
+.nye b{display:block;margin-bottom:2px}
+.nye p{margin:0;font-size:15px}
+.nye em{font-style:normal;color:var(--pea);font-weight:600;font-size:14px}
+
+/* Practical */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(24px,4vw,56px)}
+.temp{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5.5em;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.temp .tr{position:relative;height:12px;background:var(--line);border-radius:6px}
+.temp .tr i{position:absolute;top:0;bottom:0;border-radius:6px;background:linear-gradient(90deg,var(--pea),var(--mari))}
+.temp .v{text-align:right;font-weight:600}
+.axis{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5.5em;gap:10px;font-size:13px;color:var(--mute)}
+.axis div:nth-child(2){display:flex;justify-content:space-between}
+.tl{list-style:none;padding:0;margin:8px 0 0}
+.tl li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line);margin:0}
+.tl b{color:var(--pink)}
+.keyd{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:12px}
+.keyd div{background:var(--bg);border-radius:14px;padding:14px 16px;box-shadow:0 0 0 1px var(--line)}
+.keyd b{display:block;font-size:20px;color:var(--pink)}
+.bud .temp,.bud .axis{grid-template-columns:minmax(0,15em) minmax(0,1fr) 7.5em}
+.total{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;border-top:2px solid var(--ink);padding-top:12px;margin-top:4px;max-width:none}
+.total b{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:clamp(30px,4vw,40px);color:var(--pink)}
+footer{background:var(--hero);color:var(--heroInk)}
+footer p{margin:0;max-width:none}
+@media(max-width:600px){
+ body{font-size:16px}
+ table{font-size:14px}
+ .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}
+ .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start;white-space:normal}
+ .stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mute);font-weight:400}
+ .stack tr.f{background:var(--fest);padding-inline:8px;border-radius:8px}
+ .stack tr.f td{background:transparent}
+ .temp,.axis{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 4.8em}
+ .bud .temp,.bud .axis{grid-template-columns:minmax(0,1fr) 7em}.bud .temp .tr,.bud .axis div:nth-child(2){grid-column:1/-1;grid-row:2}.bud .axis div:first-child,.bud .axis div:last-child{display:none}
+ .tl li{grid-template-columns:minmax(0,1fr);gap:2px}
+ .it .head{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero band">
+ <div class="wrap">
+  <div>
+   <h1>L’Inde en famille, Noël 2027</h1>
+   <p class="meta">Du lundi 20 décembre 2027 au lundi 3 janvier 2028 · 14 nuits · 4 adultes · départ de Paris · 2 000 à 3 000 € par personne, tout compris</p>
+   <div class="reco">
+    <b>Notre conseil : Palais et backwaters</b>
+    <p>Agra, Jaipur et Udaipur, puis le Kerala : Kochi, les collines de thé de Munnar, un réveillon en bateau-maison et deux nuits de plage à Marari. C’est l’option qui réunit le mieux vos trois envies (culture, nature, plage) à un rythme équilibré, pour une première fois en Inde.</p>
+   </div>
+   <p>Huit itinéraires sont détaillés ci-dessous, tous avec au moins une nuit à Agra et une à Jaipur. Choisissez-en un ou deux en famille, puis revenez vers moi quand vous voulez pour en discuter. Les réservations attendront.</p>
+   <div class="btns"><a class="btn" href="#conseil">Voir le conseil</a><a class="btn ghost" href="#comparatif">Comparer les 8</a></div>
+  </div>
+  <svg viewBox="0 0 600 420" role="img" aria-label="Le Taj Mahal au lever du soleil, au bout de son bassin">
+   <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky1)"/><stop offset="1" style="stop-color:var(--sky2)"/></linearGradient>
+    <linearGradient id="mar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:var(--m2)"/><stop offset=".6" style="stop-color:var(--m1)"/></linearGradient>
+    <linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky2)"/><stop offset="1" style="stop-color:var(--pool)"/></linearGradient>
+   </defs>
+   <rect width="600" height="300" fill="url(#sky)"/>
+   <circle cx="300" cy="132" r="104" fill="var(--sun)" opacity=".85"/>
+   <path d="M150 70 l8 5 l8 -5 M178 52 l6 4 l6 -4 M420 64 l7 4 l7 -4" fill="none" stroke="var(--far)" stroke-width="2.5" stroke-linecap="round"/>
+   <path d="M0 268 Q50 246 110 258 T230 252 T350 258 T470 250 T600 262 V300 H0Z" fill="var(--far)"/>
+   <g fill="url(#mar)">
+    <polygon points="74,274 77,150 87,150 90,274"/><rect x="72" y="232" width="20" height="5"/><rect x="73" y="192" width="18" height="5"/><rect x="73" y="156" width="18" height="5"/><rect x="74" y="140" width="16" height="12"/><path d="M72 141 Q82 118 92 141Z"/>
+    <polygon points="510,274 513,150 523,150 526,274"/><rect x="508" y="232" width="20" height="5"/><rect x="509" y="192" width="18" height="5"/><rect x="509" y="156" width="18" height="5"/><rect x="510" y="140" width="16" height="12"/><path d="M508 141 Q518 118 528 141Z"/>
+    <polygon points="185,274 185,196 200,180 400,180 415,196 415,274"/>
+    <rect x="208" y="164" width="28" height="17"/><path d="M205 166 Q222 136 239 166Z"/>
+    <rect x="364" y="164" width="28" height="17"/><path d="M361 166 Q378 136 395 166Z"/>
+    <rect x="256" y="144" width="88" height="22"/>
+    <path d="M262 146 C230 122 244 84 300 64 C356 84 370 122 338 146Z"/>
+   </g>
+   <rect x="260" y="160" width="80" height="114" fill="var(--m1)"/>
+   <path d="M274 274 V216 Q300 180 326 216 V274Z" fill="var(--arch)"/>
+   <g fill="var(--arch)">
+    <path d="M196 266 V242 Q207 228 218 242 V266Z"/><path d="M226 266 V242 Q237 228 248 242 V266Z"/><path d="M352 266 V242 Q363 228 374 242 V266Z"/><path d="M382 266 V242 Q393 228 404 242 V266Z"/>
+    <path d="M196 224 V204 Q207 192 218 204 V224Z"/><path d="M226 224 V204 Q237 192 248 204 V224Z"/><path d="M352 224 V204 Q363 192 374 204 V224Z"/><path d="M382 224 V204 Q393 192 404 204 V224Z"/>
+   </g>
+   <path d="M262 146 C230 122 244 84 300 64 C278 90 274 122 288 146Z" fill="var(--shade)"/>
+   <polygon points="185,274 185,196 200,180 212,180 212,274" fill="var(--shade)"/>
+   <line x1="300" y1="64" x2="300" y2="36" stroke="var(--gold)" stroke-width="3"/><circle cx="300" cy="48" r="4" fill="var(--gold)"/>
+   <line x1="222" y1="140" x2="222" y2="128" stroke="var(--gold)" stroke-width="2"/><line x1="378" y1="140" x2="378" y2="128" stroke="var(--gold)" stroke-width="2"/>
+   <rect x="52" y="274" width="496" height="16" fill="var(--m2)"/>
+   <rect y="290" width="600" height="130" fill="var(--lawn)"/>
+   <polygon points="288,290 312,290 352,420 248,420" fill="url(#wat)"/>
+   <path d="M292 310 h16 M284 340 h32 M276 372 h48 M266 404 h68" stroke="var(--m1)" stroke-width="2" opacity=".55"/>
+   <g fill="var(--tree)">
+    <ellipse cx="270" cy="302" rx="5" ry="14"/><ellipse cx="254" cy="330" rx="7" ry="20"/><ellipse cx="232" cy="368" rx="9" ry="27"/><ellipse cx="204" cy="414" rx="12" ry="34"/>
+    <ellipse cx="330" cy="302" rx="5" ry="14"/><ellipse cx="346" cy="330" rx="7" ry="20"/><ellipse cx="368" cy="368" rx="9" ry="27"/><ellipse cx="396" cy="414" rx="12" ry="34"/>
+   </g>
+  </svg>
+ </div>
+</header>
+
+<nav class="scroll" id="nav" aria-label="Sections"></nav>
+
+<section class="band" id="profil">
+ <div class="wrap">
+  <h2>Ce que vous nous avez dit</h2>
+  <p class="mute">Ces réponses ont servi à classer les huit options.</p>
+  <dl class="facts" id="facts"></dl>
+ </div>
+</section>
+
+<section class="band alt" id="comparatif">
+ <div class="wrap">
+  <h2>Les huit options en un coup d’œil</h2>
+  <p>Chaque barre va de 0 à 5. « Pour vous » mesure à quel point l’itinéraire colle à vos envies. Touchez une carte pour voir son programme jour par jour.</p>
+  <div class="cards" id="cards"></div>
+ </div>
+</section>
+
+<section class="band" id="budget">
+ <div class="wrap">
+  <h2>Le budget tient entre 2 000 et 3 000 € par personne, avec des hôtels de charme</h2>
+  <div class="grid2">
+   <div>
+    <p>Estimation pour notre conseil, par personne, pour 4 adultes qui partagent 2 chambres et une voiture :</p>
+    <div class="bud">
+     <div class="axis"><div></div><div><span>0 €</span><span>400 €</span><span>800 €</span><span>1 200 €</span></div><div></div></div>
+     <div id="budrows"></div>
+    </div>
+    <p class="total"><span>Total par personne</span><b>≈ 2 150 – 3 000 €</b></p>
+    <p class="small mute">Estimation approximative en haute saison, réservée tôt. Chaque itinéraire a son estimation sur sa carte du comparatif.</p>
+   </div>
+   <div>
+    <h3>Pour rester dans le budget</h3>
+    <ul>
+     <li><b>Réserver les vols dès l’ouverture des ventes</b>, début 2027 : les prix de Noël montent vite. Comparer un retour depuis Kochi avec un vol intérieur Kochi → Delhi suivi d’un vol direct Delhi → Paris.</li>
+     <li><b>Prendre la route plutôt que l’avion</b> quand c’est possible, par exemple de Jaipur à Udaipur par le fort de Chittorgarh.</li>
+     <li><b>Dormir en haveli, homestay ou maison d’hôtes :</b> beaucoup de charme pour 60 à 120 € la chambre.</li>
+     <li><b>Réserver le réveillon en premier :</b> c’est la nuit la plus chère de l’année.</li>
+     <li><b>Une seule vraie folie,</b> le bateau-maison, qui fait aussi office d’hôtel et de restaurant pour la soirée.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="dates">
+ <div class="wrap">
+  <h2>Quatre dates à garder en tête</h2>
+  <div class="keyd">
+   <div><b>Ven. 24 et 31 déc.</b>Le Taj Mahal est fermé le vendredi. Dans les huit itinéraires, la visite tombe un mercredi ou un jeudi.</div>
+   <div><b>Sam. 25 déc.</b>Noël. Les grands sites restent ouverts, mais il y a beaucoup de monde.</div>
+   <div><b>Ven. 31 déc.</b>Réveillon. C’est la nuit la plus chère et la plus demandée de l’année : réservez-la en premier.</div>
+   <div><b>Lun. 3 jan.</b>Vol retour. Gardez toujours une nuit tampon près de l’aéroport, à cause du brouillard du matin dans le Nord.</div>
+  </div>
+ </div>
+</section>
+
+<div id="its"></div>
+
+<section class="band alt" id="pratique">
+ <div class="wrap">
+  <h2>Pratique : ce qu’il faut savoir pour ces dates</h2>
+  <div class="grid2">
+   <div>
+    <h3>Températures moyennes fin décembre</h3>
+    <div class="axis"><div></div><div><span>0°</span><span>10°</span><span>20°</span><span>30°</span></div><div></div></div>
+    <div id="temps"></div>
+    <p class="small mute" style="margin-top:8px">Valeurs approximatives, nuit et jour. Dans le Nord, le brouillard du matin peut retarder trains et vols de fin décembre à janvier.</p>
+   </div>
+   <div>
+    <h3>Quand réserver</h3>
+    <ol class="tl" id="tl"></ol>
+   </div>
+  </div>
+  <div class="grid2" style="margin-top:24px">
+   <div>
+    <h3>Sur place</h3>
+    <ul>
+     <li><b>Voiture avec chauffeur</b> pour toute la partie route : un Toyota Innova suffit pour quatre adultes et leurs bagages.</li>
+     <li><b>Guides anglophones</b> réservés à l’avance pour Delhi, Agra, Jaipur et les grands sites de chaque étape.</li>
+     <li><b>Deux chambres doubles</b> ou une suite familiale. Les homestays et haveli ont souvent des chambres familiales.</li>
+     <li><b>Argent :</b> prévoyez des espèces pour les pourboires et les petits achats ; la carte est acceptée dans les hôtels et les bons restaurants.</li>
+     <li><b>Téléphone :</b> une eSIM indienne ou internationale, activée dès l’arrivée.</li>
+    </ul>
+   </div>
+   <div>
+    <h3>Avant le départ</h3>
+    <ul>
+     <li><b>e-Visa</b> à demander en ligne quelques semaines avant, uniquement sur le site officiel <a href="https://indianvisaonline.gov.in/">indianvisaonline.gov.in</a>.</li>
+     <li><b>Santé :</b> rendez-vous dans un centre de vaccinations internationales un à deux mois avant le départ.</li>
+     <li><b>Assurance voyage</b> avec annulation et rapatriement, car les réservations de fin d’année sont souvent non remboursables.</li>
+     <li><b>Bagages :</b> plusieurs couches de vêtements (nuits fraîches dans le Nord, froides en montagne), tenue couvrante pour les temples, chaussures de marche.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p>Préparé le 24 décembre 2026. Les budgets sont des estimations approximatives par personne, pour 4 adultes qui partagent 2 chambres et une voiture. Les horaires, prix, ouvertures de routes et noms d’hôtels sont des pistes à vérifier au moment de réserver.</p>
+ </div>
+</footer>
+
+<script>
+{
+const D=["Lun 20 déc","Mar 21 déc","Mer 22 déc","Jeu 23 déc","Ven 24 déc","Sam 25 déc","Dim 26 déc","Lun 27 déc","Mar 28 déc","Mer 29 déc","Jeu 30 déc","Ven 31 déc","Sam 1 jan","Dim 2 jan","Lun 3 jan"];
+const FEST=[4,5,11];
+const ML=["Culture","Nature","Plage","Confort","Facilité"];
+
+const facts=[
+ ["Groupe","4 adultes : parents et enfants adultes"],
+ ["Envies","Culture et histoire, nature et montagne, plage"],
+ ["Expérience","Première fois en Inde pour tous"],
+ ["Hôtels","Charme, catégorie moyenne, avec une seule folie raisonnable"],
+ ["Budget","2 000 à 3 000 € par personne, tout compris (vols internationaux inclus)"],
+ ["Rythme","Détendu à équilibré"],
+ ["Guides","Anglophones, sur les grands sites"],
+ ["Vols","Depuis Paris ; arrivée et départ dans deux villes différentes possibles"],
+ ["Agra","Le homestay que vous connaissez"],
+ ["Plage","2 à 3 nuits, à Marari si possible"]
+];
+
+const its=[
+{id:"conseil",name:"Palais et backwaters",top:true,
+ tag:"Le Rajasthan des palais, puis le Kerala : vieille ville de Kochi, collines de thé, réveillon en bateau-maison et plage pour finir.",
+ inout:"Delhi → Kochi",clim:"Doux, puis chaud",bud:"≈ 2 150–3 000 €",m:[4,3,3,4,4],fit:5,
+ route:[["Delhi",1],["Agra",1],["Jaipur",3],["Udaipur",2],"vol",["Fort Kochi",2],["Munnar",2],["Bateau-maison",1],["Marari",2]],
+ pour:"La meilleure synthèse de vos envies : les grands classiques du Nord pour une première fois, puis un Sud vert et chaud, plus reposant.",
+ plus:["Trois nuits à Jaipur et deux à Udaipur, pour ne pas courir","Randonnées douces dans les plantations de Munnar","Un réveillon à quatre, original et calme","On finit au chaud, au bord de la mer"],
+ att:["Deux vols intérieurs, dont Udaipur → Kochi avec escale (une demi-journée)","Pour économiser, Jaipur → Udaipur peut se faire en voiture (environ 7 h, avec arrêt au fort de Chittorgarh)","Il fait frais le matin et le soir dans le Nord : prévoir des couches"],
+ hotels:["Delhi : Haveli Dharampura dans le vieux Delhi, ou un hôtel de catégorie moyenne à New Delhi","Agra : votre homestay","Jaipur : un haveli de charme, par ex. Alsisar Haveli ou Shahpura House","Udaipur : Jagat Niwas Palace ou Amet Haveli, au bord du lac","Fort Kochi : une maison coloniale devenue hôtel, par ex. Old Harbour Hotel","Munnar : un hôtel au milieu des plantations","Bateau-maison : un bateau à deux chambres, la seule folie que nous conseillons","Marari : une maison d’hôtes ou un petit resort en bord de plage"],
+ days:[
+ ["Delhi","Vol direct Paris → Delhi (environ 8 h 30, Air France ou Air India). Accueil, installation et premier dîner indien."],
+ ["Agra","Le matin, le vieux Delhi en rickshaw (Jama Masjid, Chandni Chowk) et le tombeau d’Humayun. L’après-midi, route vers Agra par l’autoroute (environ 3 h 30)."],
+ ["Jaipur","Taj Mahal au lever du soleil (mercredi : ouvert). Fort d’Agra, puis route vers Jaipur (environ 5 h) par Fatehpur Sikri et le puits à degrés d’Abhaneri."],
+ ["Jaipur","Fort d’Amber, puits à degrés Panna Meena, palais sur l’eau Jal Mahal. Coucher de soleil au fort de Nahargarh."],
+ ["Jaipur","City Palace, observatoire Jantar Mantar, Hawa Mahal. Atelier d’impression sur tissu, bazars. Dîner du réveillon de Noël."],
+ ["Udaipur","Noël : vol court Jaipur → Udaipur. Balade en bateau au coucher du soleil sur le lac Pichola."],
+ ["Udaipur","City Palace, temple Jagdish, jardins Saheliyon-ki-Bari. Le soir, danses folkloriques à Bagore ki Haveli."],
+ ["Fort Kochi","Vol Udaipur → Kochi avec escale. Soirée tranquille dans les ruelles coloniales de Fort Kochi."],
+ ["Fort Kochi","Filets de pêche chinois, église Saint-François, palais de Mattancherry, Jew Town et ses boutiques d’épices. Le soir, spectacle de kathakali."],
+ ["Munnar","Route vers les collines (environ 4 h), avec des cascades en chemin. Arrivée au milieu des plantations de thé."],
+ ["Munnar","Randonnée guidée dans les plantations, parc national d’Eravikulam, musée du thé."],
+ ["Bateau-maison","Route vers Alleppey (environ 4 h 30), embarquement vers midi. Croisière sur les backwaters, réveillon à bord avec un chef ; le bateau s’amarre pour la nuit."],
+ ["Marari","Débarquement le matin, 40 minutes de route jusqu’à la plage. Détente."],
+ ["Marari","Plage, piscine, massage ayurvédique, balade à vélo dans le village de pêcheurs."],
+ ["—","Route vers l’aéroport de Kochi (environ 1 h 30). Vol vers Paris avec une escale (Golfe, Delhi ou Mumbai)."]
+ ]},
+{id:"rajasthan",name:"Rajasthan royal",
+ tag:"Forts, palais, tigres de Ranthambore et réveillon sur le lac d’Udaipur. L’Inde des cartes postales, en dormant dans des demeures historiques.",
+ inout:"Delhi → Delhi",clim:"Doux",bud:"≈ 2 100–2 800 €",m:[5,2,0,4,5],fit:4,
+ route:[["Delhi",2],["Agra",1],["Ranthambore",2],["Jaipur",3],["Jodhpur",2],["Udaipur",3],"vol",["Delhi",1]],
+ pour:"Le plus confortable et le plus facile pour une première fois, avec de beaux hôtels historiques à chaque étape. Il n’y a ni plage ni vraie montagne.",
+ plus:["Des haveli (demeures historiques) devenus hôtels de charme, à prix raisonnables","Safaris pour voir des tigres","Trois nuits à Udaipur pour finir doucement","Un seul vol intérieur"],
+ att:["Plusieurs longues routes (5 à 6 h) entre Ranthambore, Jodhpur et Udaipur","Les permis de safari à Ranthambore se réservent très tôt (environ 25 à 50 € par personne et par sortie)"],
+ hotels:["Delhi : un hôtel de catégorie moyenne à New Delhi","Agra : votre homestay","Ranthambore : un lodge de catégorie moyenne, par ex. Ranthambhore Bagh","Jaipur : Alsisar Haveli ou Shahpura House","Jodhpur : un haveli au pied du fort, par ex. Pal Haveli","Udaipur : Jagat Niwas Palace ou Amet Haveli"],
+ days:[
+ ["Delhi","Arrivée de Paris, installation."],
+ ["Delhi","Le vieux Delhi en rickshaw, Jama Masjid, tombeau d’Humayun, Qutub Minar. Le soir, street food avec un guide."],
+ ["Agra","Route vers Agra (environ 3 h 30). Fort d’Agra, « Baby Taj », coucher de soleil sur le Taj depuis les jardins de Mehtab Bagh."],
+ ["Ranthambore","Taj Mahal au lever du soleil (jeudi : ouvert). Route vers Ranthambore (environ 5 h 30) par Fatehpur Sikri."],
+ ["Ranthambore","Deux safaris en jeep pour chercher les tigres. Réveillon de Noël au lodge."],
+ ["Jaipur","Noël : safari du matin, puis route vers Jaipur (environ 3 h 30). Soirée libre."],
+ ["Jaipur","Fort d’Amber, Jal Mahal, coucher de soleil au fort de Nahargarh."],
+ ["Jaipur","City Palace, Jantar Mantar, Hawa Mahal, bazars, atelier d’impression sur tissu."],
+ ["Jodhpur","Route vers Jodhpur (environ 5 h 30). Coucher de soleil sur la ville bleue."],
+ ["Jodhpur","Fort de Mehrangarh, cénotaphe de Jaswant Thada, marché Sardar. En option, tyrolienne au-dessus des remparts."],
+ ["Udaipur","Route vers Udaipur (environ 6 h), avec arrêt au temple jaïn de Ranakpur."],
+ ["Udaipur","City Palace, bateau sur le lac Pichola. Réveillon au bord du lac."],
+ ["Udaipur","Journée au fort de Kumbhalgarh : marche sur l’une des plus longues murailles du monde."],
+ ["Delhi","Vol Udaipur → Delhi. Dernière soirée à Lodhi Garden et Khan Market."],
+ ["—","Vol direct Delhi → Paris."]
+ ]},
+{id:"kerala",name:"Nord et Sud, Noël au Kerala",
+ tag:"Un Triangle d’or rapide, puis Noël dans le quartier chrétien de Kochi, le thé, les épices et quatre nuits sur les falaises de Varkala.",
+ inout:"Delhi → Trivandrum",clim:"Doux, puis chaud",bud:"≈ 2 200–2 900 €",m:[3,4,4,4,4],fit:4,
+ route:[["Delhi",1],["Agra",1],["Jaipur",2],"vol",["Fort Kochi",2],["Munnar",2],["Thekkady",1],["Bateau-maison",1],["Varkala",4]],
+ pour:"Plus de Kerala et plus de plage que dans notre conseil, mais Udaipur n’y figure pas.",
+ plus:["Noël au Kerala, avec la messe à la basilique de Fort Kochi","Plantations d’épices et cours de cuisine à Thekkady","Quatre nuits de plage pour finir"],
+ att:["Seulement deux nuits à Jaipur","Varkala est plus animée et plus routarde que Marari"],
+ hotels:["Delhi : Haveli Dharampura","Agra : votre homestay","Jaipur : Alsisar Haveli","Fort Kochi : Old Harbour Hotel ou une maison d’hôtes coloniale","Munnar : un hôtel au milieu des plantations","Thekkady : un hôtel dans les jardins d’épices","Bateau-maison : un bateau à deux chambres","Varkala : un hôtel de charme sur la falaise nord"],
+ days:[
+ ["Delhi","Arrivée de Paris, installation."],
+ ["Agra","Le vieux Delhi le matin, puis route vers Agra. Coucher de soleil sur le Taj depuis Mehtab Bagh."],
+ ["Jaipur","Taj Mahal au lever du soleil (mercredi : ouvert), puis route vers Jaipur par Fatehpur Sikri."],
+ ["Jaipur","Fort d’Amber, City Palace, Hawa Mahal, bazars."],
+ ["Fort Kochi","Vol Jaipur → Kochi avec escale. Réveillon de Noël dans le vieux quartier chrétien."],
+ ["Fort Kochi","Noël au Kerala : basilique Santa Cruz, filets chinois, palais de Mattancherry. Le soir, kathakali."],
+ ["Munnar","Route vers les collines de thé (environ 4 h)."],
+ ["Munnar","Randonnée dans les plantations, parc national d’Eravikulam."],
+ ["Thekkady","Route (environ 3 h). Jardin d’épices et cours de cuisine keralaise."],
+ ["Bateau-maison","Route vers Alleppey (environ 4 h), embarquement à midi, nuit sur les backwaters."],
+ ["Varkala","Débarquement, route vers Varkala (environ 2 h 30). Coucher de soleil sur les falaises."],
+ ["Varkala","Plage et cafés des falaises. Réveillon face à la mer."],
+ ["Varkala","Détente, ayurveda, yoga."],
+ ["Varkala","Détente. En option, barque sur le lac de Kappil."],
+ ["—","Route vers l’aéroport de Trivandrum (environ 1 h). Vol vers Paris avec escale."]
+ ]},
+{id:"ame",name:"L’âme de l’Inde",
+ tag:"Le Gange à Varanasi, le yoga à Rishikesh et le réveillon au Temple d’Or d’Amritsar. Un voyage plus spirituel qu’un circuit de visites.",
+ inout:"Delhi → Delhi",clim:"Froid",bud:"≈ 2 100–2 700 €",m:[5,2,0,3,2],fit:2,
+ route:[["Delhi",1],["Agra",1],["Jaipur",2],"vol",["Varanasi",3],"vol",["Rishikesh",3],["Amritsar",3],"vol",["Delhi",1]],
+ pour:"Pour vivre l’Inde de l’intérieur. Il est intense : à faire si toute la famille est prête à être bousculée.",
+ plus:["Le Gange à l’aube depuis une barque","Yoga et ashrams au pied de l’Himalaya","Le Temple d’Or, ouvert toute la nuit, pour le Nouvel An"],
+ att:["Le plus froid (nuits de 3 à 6 °C) et le plus exposé au brouillard","Pas de plage, et un Varanasi déroutant pour une première fois","Trois vols intérieurs, qui pèsent sur le budget"],
+ hotels:["Agra : votre homestay","Jaipur : Shahpura House","Varanasi : une guesthouse avec vue sur les ghats","Rishikesh : Aloha on the Ganges","Amritsar : Ranjit’s Svaasa"],
+ days:[
+ ["Delhi","Arrivée de Paris, installation."],
+ ["Agra","Le vieux Delhi le matin, puis route vers Agra."],
+ ["Jaipur","Taj Mahal au lever du soleil (mercredi : ouvert), Fatehpur Sikri, puis Jaipur."],
+ ["Jaipur","Fort d’Amber, City Palace. Coucher de soleil au temple des singes de Galta Ji."],
+ ["Varanasi","Vol Jaipur → Varanasi. Le soir, cérémonie de la Ganga Aarti au ghat Dashashwamedh."],
+ ["Varanasi","Noël : barque à l’aube sur le Gange, ruelles de la vieille ville. Le soir, l’aarti vu depuis une barque."],
+ ["Varanasi","Sarnath, où Bouddha a donné son premier sermon. Atelier de tissage de soie."],
+ ["Rishikesh","Vol Varanasi → Dehradun, puis 1 h de route."],
+ ["Rishikesh","Yoga au lever du soleil, ponts suspendus, ashram des Beatles. Le soir, aarti à Parmarth Niketan."],
+ ["Rishikesh","Randonnée vers les cascades de Neer Garh. En option, rafting (eau froide !)."],
+ ["Amritsar","Train ou vol, souvent via Delhi. Le soir, le Temple d’Or illuminé."],
+ ["Amritsar","Temple d’Or à l’aube, repas au langar (cuisine communautaire gratuite), cérémonie de la frontière de Wagah. Réveillon dans l’atmosphère du temple."],
+ ["Amritsar","Partition Museum, Jallianwala Bagh, balade gourmande (kulcha, lassi)."],
+ ["Delhi","Vol Amritsar → Delhi. Dernière soirée."],
+ ["—","Vol direct Delhi → Paris."]
+ ]},
+{id:"gujarat",name:"Gujarat et désert blanc",
+ tag:"Hors des sentiers battus : Udaipur, la vieille ville d’Ahmedabad, des puits à degrés et le réveillon sur le désert de sel du Kutch.",
+ inout:"Delhi → Mumbai",clim:"Doux",bud:"≈ 2 100–2 800 €",m:[4,3,1,3,3],fit:3,
+ route:[["Delhi",1],["Agra",1],["Jaipur",2],"vol",["Udaipur",2],["Ahmedabad",2],["Petit Rann",1],["Grand Rann",3],["Bhuj",1],"vol",["Mumbai",1]],
+ pour:"Pour les curieux, les amateurs d’artisanat et de photo. On y croise très peu de voyageurs occidentaux.",
+ plus:["Le désert de sel blanc à perte de vue","Villages d’artisans (broderie, poterie, peinture rogan)","Un soir à Mumbai pour finir"],
+ att:["Le village de tentes du Rann Utsav ouvre en général de novembre à février : dates 2027 à confirmer","Autour du Nouvel An, la lune devrait être proche de la nouvelle lune : superbe ciel étoilé, mais pas de désert sous la pleine lune (à vérifier)","Hôtels plus simples dans le Kutch"],
+ hotels:["Agra : votre homestay","Jaipur : Alsisar Haveli","Udaipur : Jagat Niwas Palace","Ahmedabad : House of MG ou une maison d’hôtes de la vieille ville","Petit Rann : Rann Riders, à Dasada","Grand Rann : tentes du Rann Utsav, à Dhordo (les tentes simples sont les moins chères)","Mumbai : un hôtel du quartier de Colaba"],
+ days:[
+ ["Delhi","Arrivée de Paris, installation."],
+ ["Agra","Le vieux Delhi le matin, puis route vers Agra."],
+ ["Jaipur","Taj Mahal au lever du soleil (mercredi : ouvert), Fatehpur Sikri, puis Jaipur."],
+ ["Jaipur","Fort d’Amber, City Palace, Hawa Mahal, bazars."],
+ ["Udaipur","Vol Jaipur → Udaipur. Coucher de soleil sur le lac Pichola."],
+ ["Udaipur","Noël : City Palace, temple Jagdish, soirée au bord du lac."],
+ ["Ahmedabad","Route vers Ahmedabad (environ 4 h 30). Le soir, marché nocturne de Manek Chowk."],
+ ["Ahmedabad","Balade dans la vieille ville classée à l’UNESCO, ashram de Gandhi, puits à degrés d’Adalaj."],
+ ["Petit Rann","Puits à degrés Rani ki Vav à Patan (UNESCO), temple du Soleil de Modhera, arrivée à Dasada."],
+ ["Grand Rann","Safari à l’aube (ânes sauvages, flamants), puis route vers le Grand Rann (environ 5 h). Nuit au village de tentes."],
+ ["Grand Rann","Villages d’artisans de Hodka, Bhujodi et Nirona. Coucher de soleil sur le désert blanc."],
+ ["Grand Rann","Colline de Kala Dungar, point culminant du Kutch. Réveillon sous les étoiles au village de tentes."],
+ ["Bhuj","Palais Aina Mahal et Prag Mahal à Bhuj, ou chantier naval de boutres et plage à Mandvi."],
+ ["Mumbai","Vol Bhuj → Mumbai. Marine Drive et Gateway of India au coucher du soleil."],
+ ["—","Vol direct Mumbai → Paris."]
+ ]},
+{id:"goa",name:"Taj, tigres et Goa",
+ tag:"Six jours de découvertes intenses, puis huit nuits de vacances à Goa, avec une escapade possible dans les ruines de Hampi.",
+ inout:"Delhi → Goa",clim:"Doux, puis chaud",bud:"≈ 2 300–3 200 €",m:[2,2,5,4,5],fit:2,
+ route:[["Delhi",1],["Agra",1],["Ranthambore",2],["Jaipur",2],"vol",["Goa",8]],
+ pour:"Pour un vrai temps de repos ensemble, ou une grande fête pour le Nouvel An.",
+ plus:["Très peu de changements d’hôtel","Le choix entre fête (nord de Goa) et calme (sud)","Option Hampi pour la culture"],
+ att:["Beaucoup plus de plage que les 2 à 3 nuits souhaitées","Goa est très chère et très fréquentée au Nouvel An : les prix y doublent souvent, ce qui peut dépasser votre budget"],
+ hotels:["Agra : votre homestay","Ranthambore : Ranthambhore Bagh","Jaipur : Shahpura House","Sud de Goa : cabanes et maisons d’hôtes de charme à Agonda ou Palolem","Hampi : une guesthouse près des ruines"],
+ days:[
+ ["Delhi","Arrivée de Paris, installation."],
+ ["Agra","Le vieux Delhi le matin, route vers Agra, coucher de soleil depuis Mehtab Bagh."],
+ ["Ranthambore","Taj Mahal au lever du soleil (mercredi : ouvert), puis route (environ 5 h 30) ou train jusqu’à Sawai Madhopur."],
+ ["Ranthambore","Deux safaris en jeep."],
+ ["Jaipur","Safari du matin, route vers Jaipur. Réveillon de Noël."],
+ ["Jaipur","Noël : fort d’Amber, City Palace, Hawa Mahal, bazars."],
+ ["Goa","Vol Jaipur → Goa. Installation au sud de Goa."],
+ ["Goa","Plage : Palolem, Agonda ou Cola."],
+ ["Goa","Églises du vieux Goa (UNESCO), quartier portugais de Fontainhas à Panjim."],
+ ["Goa ou Hampi","En option, deux nuits à Hampi, cité royale en ruines au milieu des rochers (environ 6 h de route). Sinon, plantation d’épices et cascades de Dudhsagar."],
+ ["Goa ou Hampi","Hampi : temple de Virupaksha, lever du soleil sur la colline de Matanga. Sinon, kayak et sortie en mer pour voir les dauphins."],
+ ["Goa","Réveillon : grande fête au nord (Anjuna, Vagator) ou dîner calme au sud."],
+ ["Goa","Détente. Le soir, marché nocturne du samedi à Arpora."],
+ ["Goa","Détente, dernier coucher de soleil."],
+ ["—","Vol vers Paris avec escale."]
+ ]},
+{id:"himalaya",name:"Himalaya et Kolkata",
+ tag:"Noël dans un domaine de thé à Darjeeling, monastères du Sikkim, réveillon à Gangtok, et pour finir Kolkata, sa cuisine et ses lumières.",
+ inout:"Delhi → Kolkata",clim:"Froid",bud:"≈ 2 200–2 900 €",m:[4,5,0,4,3],fit:4,
+ route:[["Delhi",1],["Agra",1],["Jaipur",2],"vol",["Darjeeling",3],["Pelling",2],["Gangtok",3],"vol",["Kolkata",2]],
+ pour:"Pour la montagne et les grands paysages. Décembre est le mois le plus clair pour voir l’Himalaya. Il n’y a pas de plage.",
+ plus:["Lever du soleil sur le Kangchenjunga, le 3e plus haut sommet du monde","Petit train de l’Himalaya classé à l’UNESCO","Belles randonnées à la journée"],
+ att:["Nuits froides (2 à 6 °C), chambres parfois peu chauffées","Routes de montagne lentes (environ 25 km/h)","Permis du Sikkim pour les étrangers : gratuit, obtenu sur place ou en ligne","Le nord du Sikkim est souvent fermé en hiver : il n’est pas au programme"],
+ hotels:["Agra : votre homestay","Jaipur : Alsisar Haveli","Darjeeling : Windamere Hotel, ou une maison d’hôtes dans un domaine de thé","Pelling : The Elgin Mount Pandim","Gangtok : un hôtel de charme près de MG Marg","Kolkata : un hôtel de catégorie moyenne près de Park Street"],
+ days:[
+ ["Delhi","Arrivée de Paris, installation."],
+ ["Agra","Le vieux Delhi le matin, puis route vers Agra."],
+ ["Jaipur","Taj Mahal au lever du soleil (mercredi : ouvert), Fatehpur Sikri, puis Jaipur."],
+ ["Jaipur","Fort d’Amber, City Palace, bazars."],
+ ["Darjeeling","Vol Jaipur → Bagdogra avec escale, puis route vers Darjeeling (environ 3 h). Réveillon de Noël dans un domaine de thé."],
+ ["Darjeeling","Noël : lever du soleil sur le Kangchenjunga depuis Tiger Hill, monastère de Ghoom."],
+ ["Darjeeling","Petit train de l’Himalaya, dégustation de thé, zoo des pandas roux et institut d’alpinisme."],
+ ["Pelling","Route à travers les vallées (environ 5 h)."],
+ ["Pelling","Monastère de Pemayangtse, ruines de Rabdentse, randonnée jusqu’au lac sacré de Khecheopalri."],
+ ["Gangtok","Route (environ 5 h) par le grand Bouddha de Ravangla."],
+ ["Gangtok","Monastères de Rumtek et d’Enchey, flânerie sur MG Marg."],
+ ["Gangtok","Lac Tsomgo à 3 750 m, si la route est ouverte. Réveillon sur MG Marg, la rue piétonne animée."],
+ ["Kolkata","Route vers Bagdogra (environ 4 h 30), vol vers Kolkata."],
+ ["Kolkata","Victoria Memorial, marché aux fleurs sous le pont de Howrah, potiers de Kumartuli, Park Street illuminée, cuisine bengalie."],
+ ["—","Vol vers Paris avec escale."]
+ ]},
+{id:"meghalaya",name:"Assam et Meghalaya",
+ tag:"Les rhinocéros de Kaziranga pour Noël, les ponts de racines vivantes, une rivière transparente et le réveillon dans la « capitale du rock » indienne.",
+ inout:"Delhi → Kolkata",clim:"Frais",bud:"≈ 2 000–2 600 €",m:[2,5,0,2,2],fit:3,
+ route:[["Delhi",1],["Agra",1],["Jaipur",2],"vol",["Kaziranga",3],["Shillong",1],["Sohra",2],["Mawlynnong",1],["Shillong",2],"vol",["Kolkata",1]],
+ pour:"Le plus aventureux, et le meilleur pour la randonnée. Très peu de touristes étrangers.",
+ plus:["Rhinocéros, éléphants et buffles en safari","La randonnée jusqu’au double pont de racines","Villages khasis et nuit chez l’habitant"],
+ att:["Hôtels simples, surtout des guesthouses et homestays","Arrivée à Kaziranga après une longue journée de voyage","Soleil couché vers 16 h 30 dans le Nord-Est"],
+ hotels:["Agra : votre homestay","Jaipur : Alsisar Haveli","Kaziranga : Wild Grass Lodge","Shillong : Ri Kynjai, au bord du lac Umiam","Sohra : Polo Orchid Resort","Mawlynnong : chez l’habitant","Kolkata : un hôtel près de Park Street"],
+ days:[
+ ["Delhi","Arrivée de Paris, installation."],
+ ["Agra","Le vieux Delhi le matin, puis route vers Agra."],
+ ["Jaipur","Taj Mahal au lever du soleil (mercredi : ouvert), Fatehpur Sikri, puis Jaipur."],
+ ["Jaipur","Fort d’Amber, City Palace, Hawa Mahal, bazars."],
+ ["Kaziranga","Vol Jaipur → Guwahati avec escale, puis route vers Kaziranga (environ 5 h). Longue journée."],
+ ["Kaziranga","Noël : safari en jeep dans la zone centrale (rhinocéros, éléphants, buffles)."],
+ ["Kaziranga","Safari dans une autre zone, plantation de thé, village local."],
+ ["Shillong","Route (environ 6 h), lac Umiam."],
+ ["Sohra","Route (environ 1 h 30). Cascade de Nohkalikai, grotte de Mawsmai."],
+ ["Sohra","Randonnée jusqu’au double pont de racines de Nongriat (environ 3 500 marches à descendre puis remonter), baignade dans les bassins naturels."],
+ ["Mawlynnong","Village réputé le plus propre d’Asie, pont de racines de Riwai, barque sur la rivière transparente Umngot à Dawki. Nuit chez l’habitant."],
+ ["Shillong","Retour à Shillong (environ 3 h), musée Don Bosco des cultures du Nord-Est. Réveillon en musique live."],
+ ["Shillong","Randonnée aux canyons de Laitlum, chutes d’Elephant Falls, cafés."],
+ ["Kolkata","Route vers l’aéroport de Guwahati (environ 3 h), vol vers Kolkata. Soirée sur Park Street."],
+ ["—","Vol vers Paris avec escale."]
+ ]}
+];
+
+const nye=[
+ ["A · Réveillon à Fort Kochi","Le carnaval de Kochi : grande fête de rue et effigie géante brûlée à minuit. Festif et populaire, avec beaucoup de monde.",false],
+ ["B · Réveillon à la plage","Dîner de gala pieds dans le sable à Marari, trois nuits de plage ; le bateau-maison se fait alors en journée.",false],
+ ["C · Réveillon en bateau-maison","Une soirée à quatre sur les backwaters avec un chef à bord, puis deux nuits à la plage. Calme, original et inoubliable.",true]
+];
+
+const temps=[["Delhi, Agra, Jaipur",7,23],["Udaipur, Jodhpur",9,26],["Kutch (désert)",10,28],["Varanasi, Amritsar",5,20],["Darjeeling, Gangtok",3,13],["Shillong, Sohra",6,17],["Kerala, Goa",23,32]];
+
+const tl=[["Janvier 2027","Choisir l’itinéraire en famille. Réserver d’abord les nuits clés, qui partent vite : réveillon, bateau-maison, plage, lodges safari, tentes du Kutch."],["Début 2027","Réserver les vols internationaux dès l’ouverture des ventes (environ 11 mois avant) et les permis de safari si besoin."],["Printemps–été 2027","Réserver le chauffeur, les guides anglophones et les vols intérieurs."],["Fin octobre 2027","Ouverture des réservations de trains, 60 jours avant le voyage."],["Novembre 2027","e-Visa, assurance voyage, rendez-vous santé."]];
+
+const $=id=>document.getElementById(id);
+const pl=n=>n+" nuit"+(n>1?"s":"");
+
+$("nav").innerHTML=[["conseil","Notre conseil"],["comparatif","Comparatif"],["budget","Budget"],...its.slice(1).map(i=>[i.id,i.name]),["pratique","Pratique"]].map(([h,t])=>`<a href="#${h}">${t}</a>`).join("");
+
+$("facts").innerHTML=facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
+
+const bar=(l,v,c="")=>`<div class="m ${c}"><span>${l}</span><div class="bar"><i style="width:${v*20}%"></i></div></div>`;
+const stops=i=>i.route.filter(r=>r!=="vol").map(r=>r[0]).filter((v,k,a)=>a.indexOf(v)===k).join(" · ");
+
+$("cards").innerHTML=its.map(i=>`<a class="card${i.top?" top":""}" href="#${i.id}">
+${i.top?'<span class="lab">Notre conseil</span>':""}
+<h3>${i.name}</h3><p class="rt">${stops(i)}</p>
+${bar("Pour vous",i.fit,"fit")}${i.m.map((v,k)=>bar(ML[k],v)).join("")}
+<div class="kv"><span>Climat</span><span>${i.clim}</span><span>Vols</span><span>${i.inout}</span><span>Hôtels</span><span>${i.route.filter(r=>r!=="vol").length} étapes</span><span>Budget</span><span>${i.bud} / pers.</span></div>
+</a>`).join("");
+
+const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join("")}</ul>`;
+
+$("its").innerHTML=its.map((i,k)=>`<section class="band it${k%2?" alt":""}" id="${i.id}"><div class="wrap">
+${i.top?'<span class="pill">Notre conseil</span>':""}
+<div class="head"><div><h2>${i.name}</h2><p class="tag">${i.tag}</p></div><p class="mute small" style="margin:0">Vols : ${i.inout} · Budget ${i.bud} par personne, tout compris</p></div>
+<ol class="steps">${i.route.map(r=>r==="vol"?'<li class="fly">vol</li>':`<li><b>${r[0]}</b><span>${pl(r[1])}</span></li>`).join("")}</ol>
+${i.top?`<h3>Où passer le réveillon ? Trois versions du même voyage</h3><div class="nye">${nye.map(([t,d,p])=>`<div${p?' class="pick"':""}><b>${t}</b><p>${d}</p>${p?"<em>Notre choix, détaillé ci-dessous</em>":""}</div>`).join("")}</div>`:""}
+<div class="cols">
+<div class="side">
+<h3>Pour qui</h3><p>${i.pour}</p>
+<h3>Points forts</h3>${ul(i.plus)}
+<h3>À savoir</h3>${ul(i.att)}
+<h3>Idées d’hôtels</h3>${ul(i.hotels)}
+</div>
+<div><table class="stack"><thead><tr><th>Jour</th><th>Nuit à</th><th>Programme</th></tr></thead><tbody>
+${i.days.map(([n,p],d)=>`<tr${FEST.includes(d)?' class="f"':""}><td class="d">${D[d]}</td><td class="n">${n}</td><td>${p}</td></tr>`).join("")}
+</tbody></table></div>
+</div></div></section>`).join("");
+
+$("temps").innerHTML=temps.map(([r,a,b])=>`<div class="temp"><span>${r}</span><div class="tr"><i style="left:${a/35*100}%;width:${(b-a)/35*100}%"></i></div><span class="v">${a}–${b} °C</span></div>`).join("");
+
+const budrows=[["Vols Paris–Inde (arrivée Delhi, départ Kochi)",800,1100],["Hébergement, 14 nuits, bateau-maison compris",600,800],["Vols intérieurs (2)",150,250],["Voiture avec chauffeur, partagée à 4",150,200],["Guides et entrées des sites",150,200],["Repas",250,350],["Pourboires et extras",50,100]];
+const eur=n=>n.toLocaleString("fr-FR").replace(/\u202f|\u00a0/g," ");
+$("budrows").innerHTML=budrows.map(([r,a,b])=>`<div class="temp"><span>${r}</span><div class="tr"><i style="left:${a/1200*100}%;width:${(b-a)/1200*100}%"></i></div><span class="v">${eur(a)}–${eur(b)} €</span></div>`).join("");
+
+$("tl").innerHTML=tl.map(([w,t])=>`<li><b>${w}</b><span>${t}</span></li>`).join("");
+}
+</script>
+</body>
+</html>
